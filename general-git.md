@@ -10,5 +10,6 @@ git add .
 git commit -m "Initial add command memos"
 git branch -M main
 git remote add origin https://github.com/hhelibex/command-memo
+git pull origin main --allow-unrelated-histories
 git push -u origin main
 ```
